@@ -1,0 +1,2 @@
+C | Fictional governance memo
+Before adoption, compare total cost, latency, privacy and workload variability. Human review is required for every research brief. No measured cost or latency numbers are available.

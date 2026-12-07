@@ -1,0 +1,12 @@
+type Source struct {
+    id string
+    title string
+    score int
+}
+func is_strong(s Source) bool {
+    return s.score == 3
+}
+func main() {
+    s := Source{id: "A", title: "Local inference", score: 3}
+    println(is_strong(s))
+}

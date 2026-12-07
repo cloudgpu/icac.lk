@@ -1,0 +1,6 @@
+agent ExternalSkillDemo {
+    skills ["research-policy"]
+    input { question string }
+    output { summary string }
+    task "Investigate: {{question}}"
+}

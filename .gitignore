@@ -1,0 +1,8 @@
+# Local Hola session state (contains agent DB, not project content)
+.hola/
+# Python
+__pycache__/
+*.pyc
+# Compiled Hola agent binaries and outputs
+researcher
+draft.json

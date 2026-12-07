@@ -1,0 +1,2 @@
+A | Fictional internal engineering note
+For stable, sensitive workloads, local inference may reduce exposure to third-party endpoints and improve control. Hardware acquisition, maintenance and utilization must be measured. No cost comparison is available.

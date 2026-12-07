@@ -1,0 +1,2 @@
+B | Fictional infrastructure evaluation
+Cloud inference may be convenient for bursty workloads because capacity can be provisioned as needed. Network latency, data policies and usage-based cost need evaluation. This is not a benchmark.

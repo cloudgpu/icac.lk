@@ -1,0 +1,9 @@
+{
+  "summary": "A suggests local for stable sensitive workloads; B suggests cloud for bursts. C requires measuring cost and latency before choosing. No measured numbers are provided.",
+  "source_ids": [
+    "A",
+    "B",
+    "C"
+  ],
+  "needs_review": true
+}

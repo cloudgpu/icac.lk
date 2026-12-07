@@ -1,0 +1,11 @@
+agent Calculator {
+    persona "Always use multiply for products."
+    input { question string }
+    output { result int }
+    task "{{question}}"
+    max_turns 8
+    // Multiplies two integers exactly.
+    func multiply(a int, b int) int {
+        return a * b
+    }
+}

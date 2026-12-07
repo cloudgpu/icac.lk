@@ -1,0 +1,17 @@
+agent Assistant {
+    persona "You are a software engineering tutor."
+    goal "Explain concepts clearly."
+    input { question string }
+    output { answer string }
+    task "Explain: {{question}}"
+    max_turns 5
+}
+
+// With Assistant declared in the same program:
+agent Coordinator {
+    input { request string }
+    output { answer string }
+    task "Consult the tutor: {{request}}"
+    max_turns 8
+    tool consult = agent Assistant
+}

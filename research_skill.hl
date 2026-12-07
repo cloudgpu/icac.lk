@@ -1,0 +1,12 @@
+skill research_policy {
+    instructions `Cite source IDs. Compare conflicting evidence.
+State uncertainty. Do not publish.`
+    tool policy() = read "policy.txt"
+}
+
+agent ResearchSkillDemo {
+    skills [research_policy]
+    input { question string }
+    output { summary string }
+    task "Investigate: {{question}}"
+}

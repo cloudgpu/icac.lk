@@ -1,0 +1,8 @@
+agent Assistant {
+    persona "You are a software engineering tutor."
+    goal "Explain concepts clearly."
+    input { question string }
+    output { answer string }
+    task "Explain: {{question}}"
+    max_turns 5
+}

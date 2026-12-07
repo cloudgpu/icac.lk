@@ -1,0 +1,6 @@
+agent RestrictedReviewer extends coder {
+    deny ["exec", "edit", "git"]
+    input { request string }
+    task "{{request}}"
+    max_turns 5
+}

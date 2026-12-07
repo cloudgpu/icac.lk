@@ -1,0 +1,11 @@
+abstract agent BaseResearch {
+    persona "You are a careful researcher."
+    tools ["fs", "search"]
+}
+agent EvidenceReviewer extends BaseResearch {
+    persona "Compare sources critically."
+    input { question string }
+    output { summary string }
+    task "Investigate: {{question}}"
+    max_turns 5
+}

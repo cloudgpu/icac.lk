@@ -1,0 +1,1 @@
+Read the three fictional sources. Compare local and cloud inference. Build research.py and test_research.py using the Python standard library. Use source IDs, reject unknown IDs, and write a cited brief.md. Do not use external network or publish.

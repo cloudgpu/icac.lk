@@ -1,0 +1,9 @@
+func main() {
+    name := "Hola"
+    var briefs int = 20
+    var minutes float = 90.0
+    var active bool = true
+    println(name, briefs)
+    println(float(briefs) * minutes)
+    println(active)
+}
