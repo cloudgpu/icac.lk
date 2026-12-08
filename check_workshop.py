@@ -9,7 +9,7 @@ def main():
         if set(sources) != {"A", "B", "C"}:
             raise ValueError("expected exactly sources A, B, C")
         draft = json.loads((ROOT / "draft.json").read_text(encoding="utf-8"))
-        validate(draft, sources)
+        draft = validate(draft, sources)
         ids = draft["source_ids"]
         if len(ids) != 3 or set(ids) != {"A", "B", "C"}:
             raise ValueError("final draft must cite A, B and C exactly once in source_ids")

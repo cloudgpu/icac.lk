@@ -37,7 +37,7 @@ For the deliberate bug repair, paste this into the same chat after reproducing t
 
 Fix the failing unknown-source test without weakening tests.
 
-The ZIP already includes a working Python reference checkpoint, so Hola may inspect or improve it rather than generate everything from nothing. Keep an untouched copy of the ZIP. The instructor demonstrates the deliberate bug on practical guide page 3: remove `or i not in sources` from `research.py`, reproduce `test_unknown`, then repair and rerun. Do not delete tests. If generation stalls, restore the original checkpoint and continue.
+The ZIP already includes a working Python reference checkpoint, so Hola may inspect or improve it rather than generate everything from nothing. Keep an untouched copy of the ZIP. The instructor demonstrates the deliberate bug on practical guide page 3: remove the source-ID guard `or any(i.strip().upper() not in sources for i in ids)` from `research.py`, reproduce `test_unknown`, then repair and rerun. Do not delete tests. If generation stalls, restore the original checkpoint and continue.
 
 ## 2. Forward deployment — 10:45–11:25 (slides 17–30)
 
